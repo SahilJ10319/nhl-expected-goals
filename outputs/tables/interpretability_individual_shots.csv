@@ -1,0 +1,5 @@
+example,shotID,season,game_id,event_id,eligible_observations,subgroup_median_distance,shot_distance,shot_angle,shot_type,rebound,rush,empty_net,shooting_skaters,defending_skaters,manpower_advantage,preceding_event,basic_xg,expanded_xg,moneypuck_xg,observed_goal
+A — Conventional wrist shot,0,2025,20001,14,83244,38.0,38.0,35.362461887100004,WRIST,0,0,0,5.0,5.0,0.0,FAC,0.038753733013276725,0.032113324315474305,0.0175103,0
+B — Occupied-net rebound,918,2025,20012,26,18506,9.486832980510002,9.486832980510002,71.5650511771,WRIST,1,0,0,4.0,4.0,0.0,MISS,0.09572723594030826,0.19767938616864633,0.145043,0
+C — Empty-net opportunity,15109,2025,20178,313,1992,45.0,45.0,12.8042660653,WRIST,0,0,1,5.0,6.0,-1.0,FAC,0.0336912733245993,0.44626290083398246,0.6890390000000001,1
+D — Skater advantage,672,2025,20009,43,34832,31.0,31.0,9.16234704572,WRIST,0,0,0,5.0,4.0,1.0,FAC,0.07473869780974773,0.08022620469556306,0.025772000000000003,0

@@ -1,0 +1,23 @@
+model_id,model,predictor,value,reference_value,log_odds_change,odds_ratio
+m1_basic,M1 — Basic,arenaAdjustedShotDistance,10.0,30.0,1.2246278831497441,3.4028995708901673
+m1_basic,M1 — Basic,arenaAdjustedShotDistance,30.0,30.0,0.0,1.0
+m1_basic,M1 — Basic,arenaAdjustedShotDistance,50.0,30.0,-1.1391571306934871,0.3200887010896572
+m1_basic,M1 — Basic,arenaAdjustedShotDistance,70.0,30.0,-1.3761782955405202,0.25254185148639263
+m1_basic,M1 — Basic,arenaAdjustedShotDistance,90.0,30.0,-0.5270173373057776,0.590363200564409
+m1_basic,M1 — Basic,shotAngleAdjusted,0.0,30.0,0.3583505013358831,1.430967088468277
+m1_basic,M1 — Basic,shotAngleAdjusted,15.0,30.0,0.15682402596713826,1.1697897431687876
+m1_basic,M1 — Basic,shotAngleAdjusted,30.0,30.0,0.0,1.0
+m1_basic,M1 — Basic,shotAngleAdjusted,45.0,30.0,-0.23583771504492543,0.7899088538545458
+m1_basic,M1 — Basic,shotAngleAdjusted,60.0,30.0,-0.5586899057149378,0.5719578919895687
+m1_basic,M1 — Basic,shotAngleAdjusted,75.0,30.0,-0.8443479171423767,0.4298375565467315
+m2_expanded,M2 — Expanded,arenaAdjustedShotDistance,10.0,30.0,1.0680914201131826,2.909820571817588
+m2_expanded,M2 — Expanded,arenaAdjustedShotDistance,30.0,30.0,0.0,1.0
+m2_expanded,M2 — Expanded,arenaAdjustedShotDistance,50.0,30.0,-1.1130786354490905,0.328545929352869
+m2_expanded,M2 — Expanded,arenaAdjustedShotDistance,70.0,30.0,-1.6127815713341773,0.1993323849804332
+m2_expanded,M2 — Expanded,arenaAdjustedShotDistance,90.0,30.0,-1.114792278775293,0.32798340093787337
+m2_expanded,M2 — Expanded,shotAngleAdjusted,0.0,30.0,0.31907794667592265,1.375858564328136
+m2_expanded,M2 — Expanded,shotAngleAdjusted,15.0,30.0,0.13412414721744492,1.143534777493306
+m2_expanded,M2 — Expanded,shotAngleAdjusted,30.0,30.0,0.0,1.0
+m2_expanded,M2 — Expanded,shotAngleAdjusted,45.0,30.0,-0.23623778234954568,0.7895929003540354
+m2_expanded,M2 — Expanded,shotAngleAdjusted,60.0,30.0,-0.5598504259172715,0.5712945083105655
+m2_expanded,M2 — Expanded,shotAngleAdjusted,75.0,30.0,-0.8351266330285649,0.43381954207203227

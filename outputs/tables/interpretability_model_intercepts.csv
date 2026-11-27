@@ -1,0 +1,3 @@
+model_id,model,intercept,encoded_features
+m1_basic,M1 — Basic,-2.8401535523412975,18
+m2_expanded,M2 — Expanded,-3.120622435055653,40
