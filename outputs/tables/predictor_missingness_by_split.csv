@@ -1,0 +1,17 @@
+Variable,Training,Validation,Testing
+shotType,0.013598876995964205,0.7811924841920997,0.9964832462856642
+shooterLeftRight,0.006266763592610232,1.0126872203453607,2.1610681564432697
+lastEventCategory,0.00012533527185220464,0.0,0.0
+arenaAdjustedShotDistance,0.0,0.0,0.0
+shotAngleAdjusted,0.0,0.0,0.0
+timeSinceLastEvent,0.0,0.0,0.0
+distanceFromLastEvent,0.0,0.0,0.0
+shotAnglePlusRebound,0.0,0.0,0.0
+homeSkatersOnIce,0.0,0.0,0.0
+awaySkatersOnIce,0.0,0.0,0.0
+homeTeamGoals,0.0,0.0,0.0
+awayTeamGoals,0.0,0.0,0.0
+shotRebound,0.0,0.0,0.0
+shotRush,0.0,0.0,0.0
+shotOnEmptyNet,0.0,0.0,0.0
+offWing,0.0,0.0,0.0

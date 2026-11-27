@@ -1,0 +1,19 @@
+Check,Flagged Observations,Percentage
+Invalid target values,0,0.0
+Unrecognized shot event,0,0.0
+Goal and event mismatch,0,0.0
+Negative adjusted shot distance,0,0.0
+Negative raw shot distance,0,0.0
+Shot angle outside 0–180 degrees,0,0.0
+Negative time since last event,1,4.8091743657540615e-05
+Negative distance from last event,0,0.0
+Invalid home skater count,24,0.0011542018477809749
+Invalid away skater count,26,0.001250385335096056
+Negative home team score,0,0.0
+Negative away team score,0,0.0
+Unrecognized shooting team,0,0.0
+MoneyPuck probability outside 0–1,0,0.0
+Non-binary values in shotRebound,0,0.0
+Non-binary values in shotRush,0,0.0
+Non-binary values in shotOnEmptyNet,0,0.0
+Non-binary values in offWing,0,0.0

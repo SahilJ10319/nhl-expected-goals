@@ -1,0 +1,18 @@
+Measurement,Value
+Raw shot observations,2079359.0
+Historical seasons,19.0
+Original attributes,124.0
+Loaded attributes,29.0
+Total goals,140157.0
+Total non-goals,1939202.0
+Overall goal prevalence (%),6.7404
+Unique games,24536.0
+Rows with missing values,12154.0
+Total missing entries,12256.0
+Duplicate shot identifiers,0.0
+Repeated composite event groups,1541.0
+Verified redundant event records,1541.0
+Numerical anomaly observations,51.0
+Potential exceptional period observations,1.0
+Basic candidate predictors,3.0
+Contextual candidate predictors,13.0
