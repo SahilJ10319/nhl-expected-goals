@@ -1,0 +1,3 @@
+representation,mean_validation_log_loss,models_evaluated
+Spline,0.23255391763592698,2
+Linear,0.23295722970997024,2

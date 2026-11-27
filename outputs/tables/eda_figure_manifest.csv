@@ -1,0 +1,13 @@
+Figure,Size (KiB),Status
+eda_01_training_target_distribution.png,105.46,Verified
+eda_02_temporal_scoring_trends.png,253.91,Verified
+eda_03_shot_distance.png,187.78,Verified
+eda_04_shot_angle.png,164.15,Verified
+eda_05_distance_empty_net.png,160.98,Verified
+eda_06_spatial_shot_frequency.png,140.53,Verified
+eda_07_spatial_goal_probability.png,136.15,Verified
+eda_08_shot_type_analysis.png,186.57,Verified
+eda_09_contextual_scoring_relationships.png,187.25,Verified
+eda_10_preceding_event_movement.png,209.73,Verified
+eda_11_manpower_score_situation.png,235.39,Verified
+eda_12_predictor_correlation_heatmap.png,379.85,Verified

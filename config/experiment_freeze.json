@@ -1,0 +1,259 @@
+{
+    "project": "From Shot to Goal",
+    "status": "frozen_before_test_evaluation",
+    "random_state": 42,
+    "dataset": {
+        "path": "data/processed/nhl_shots_processed.parquet",
+        "sha256": "6b781c79fed33d2a3564575fc65d99b44ba90cb974a805e2d4ab9d5661f51fec",
+        "feature_config_sha256": "a8788f92ffe43362210760bf2a932c95b02100774f1ec9412b3ca2638a21aa4b"
+    },
+    "partitions": {
+        "training": {
+            "first_season": 2007,
+            "last_season": 2021,
+            "observations": 1594178
+        },
+        "validation": {
+            "first_season": 2022,
+            "last_season": 2023,
+            "observations": 244498
+        },
+        "testing": {
+            "first_season": 2024,
+            "last_season": 2025,
+            "observations": 239141
+        }
+    },
+    "target": "goal",
+    "game_key": [
+        "season",
+        "game_id"
+    ],
+    "baseline_probability": 0.06631317205481446,
+    "primary_models": [
+        "m1_basic",
+        "m2_expanded"
+    ],
+    "model_family": "L2-regularized logistic regression",
+    "geometry_representation": "Spline",
+    "spline_configuration": {
+        "n_knots": 5,
+        "degree": 2,
+        "knots": "uniform",
+        "include_bias": false,
+        "extrapolation": "constant"
+    },
+    "regularization_search_space": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+    ],
+    "rare_event_min_frequency": 200,
+    "evaluation": {
+        "primary_metric": "log_loss",
+        "secondary_metrics": [
+            "brier_score",
+            "roc_auc",
+            "average_precision"
+        ],
+        "external_benchmark": "xGoal",
+        "bootstrap": {
+            "replicates": 2000,
+            "confidence_level": 0.95,
+            "method": "paired_game_level",
+            "stratify_by": "season",
+            "effect": "basic_log_loss_minus_expanded_log_loss",
+            "interval": "percentile",
+            "random_state": 42
+        },
+        "calibration_bins": 10,
+        "report_by_season": true,
+        "evaluate_all_sensitivity_models": true,
+        "allow_test_based_model_selection": false,
+        "refit_using_validation": false
+    },
+    "artifacts": [
+        {
+            "artifact_id": "m1_basic",
+            "role": "Primary",
+            "model": "M1 \u2014 Basic",
+            "experiment": "Primary specification",
+            "path": "models/m1_basic.joblib",
+            "features": [
+                "arenaAdjustedShotDistance",
+                "shotAngleAdjusted",
+                "shotType"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 18,
+            "validation_log_loss": 0.23633732182429906,
+            "size_bytes": 2152,
+            "sha256": "06cd3c8dfa1e030a2145e550a4ff5a87310a79bc95bae2ecf0ba5df661e71576",
+            "predictions_verified": true
+        },
+        {
+            "artifact_id": "m2_expanded",
+            "role": "Primary",
+            "model": "M2 \u2014 Expanded",
+            "experiment": "Primary specification",
+            "path": "models/m2_expanded.joblib",
+            "features": [
+                "arenaAdjustedShotDistance",
+                "shotAngleAdjusted",
+                "shotType",
+                "timeSinceLastEvent",
+                "distanceFromLastEvent",
+                "shootingSkaters",
+                "defendingSkaters",
+                "scoreDifferential",
+                "shotRebound",
+                "shotRush",
+                "shotOnEmptyNet",
+                "lastEventCategory",
+                "offWingStatus"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 40,
+            "validation_log_loss": 0.22877051344755492,
+            "size_bytes": 3461,
+            "sha256": "493f186aa22717bd86e175bda841fe771ccb972df6741d5cf3d41472300d0fde",
+            "predictions_verified": true
+        },
+        {
+            "artifact_id": "m1_raw_distance",
+            "role": "Sensitivity",
+            "model": "M1 \u2014 Basic",
+            "experiment": "Raw shot distance",
+            "path": "models/m1_raw_distance.joblib",
+            "features": [
+                "shotDistance",
+                "shotAngleAdjusted",
+                "shotType"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 18,
+            "validation_log_loss": 0.23622244347460375,
+            "size_bytes": 2148,
+            "sha256": "ff0eca6615ede049d770358832951388e5266f32f427341ee4ea203ddc8b85ca",
+            "predictions_verified": true
+        },
+        {
+            "artifact_id": "m2_raw_distance",
+            "role": "Sensitivity",
+            "model": "M2 \u2014 Expanded",
+            "experiment": "Raw shot distance",
+            "path": "models/m2_raw_distance.joblib",
+            "features": [
+                "shotDistance",
+                "shotAngleAdjusted",
+                "shotType",
+                "timeSinceLastEvent",
+                "distanceFromLastEvent",
+                "shootingSkaters",
+                "defendingSkaters",
+                "scoreDifferential",
+                "shotRebound",
+                "shotRush",
+                "shotOnEmptyNet",
+                "lastEventCategory",
+                "offWingStatus"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 40,
+            "validation_log_loss": 0.22861514783168252,
+            "size_bytes": 3449,
+            "sha256": "2fe4a7b1be29c510f57fd692c43ea15463c0f6a81084bc312fcbd2530473eff0",
+            "predictions_verified": true
+        },
+        {
+            "artifact_id": "m2_without_score",
+            "role": "Sensitivity",
+            "model": "M2 \u2014 Expanded",
+            "experiment": "Without score differential",
+            "path": "models/m2_without_score.joblib",
+            "features": [
+                "arenaAdjustedShotDistance",
+                "shotAngleAdjusted",
+                "shotType",
+                "timeSinceLastEvent",
+                "distanceFromLastEvent",
+                "shootingSkaters",
+                "defendingSkaters",
+                "shotRebound",
+                "shotRush",
+                "shotOnEmptyNet",
+                "lastEventCategory",
+                "offWingStatus"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 39,
+            "validation_log_loss": 0.22875959409322127,
+            "size_bytes": 3397,
+            "sha256": "e5f8500daf8903a5dfb999d95767a52f3bdef1ec9481708d3137ba0c090a8868",
+            "predictions_verified": true
+        },
+        {
+            "artifact_id": "m1_unknown_suppressed",
+            "role": "Sensitivity",
+            "model": "M1 \u2014 Basic",
+            "experiment": "Unknown shot type suppressed",
+            "path": "models/m1_unknown_suppressed.joblib",
+            "features": [
+                "arenaAdjustedShotDistance",
+                "shotAngleAdjusted",
+                "shotType"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 17,
+            "validation_log_loss": 0.236073596957778,
+            "size_bytes": 2214,
+            "sha256": "7092c090d018c7575f05e8d591b76231bbf8006246f4fd214cde52871262c951",
+            "predictions_verified": true
+        },
+        {
+            "artifact_id": "m2_unknown_suppressed",
+            "role": "Sensitivity",
+            "model": "M2 \u2014 Expanded",
+            "experiment": "Unknown shot type suppressed",
+            "path": "models/m2_unknown_suppressed.joblib",
+            "features": [
+                "arenaAdjustedShotDistance",
+                "shotAngleAdjusted",
+                "shotType",
+                "timeSinceLastEvent",
+                "distanceFromLastEvent",
+                "shootingSkaters",
+                "defendingSkaters",
+                "scoreDifferential",
+                "shotRebound",
+                "shotRush",
+                "shotOnEmptyNet",
+                "lastEventCategory",
+                "offWingStatus"
+            ],
+            "representation": "Spline",
+            "C": 0.01,
+            "encoded_features": 39,
+            "validation_log_loss": 0.22857503817746827,
+            "size_bytes": 3573,
+            "sha256": "01598608db2ec264befff148a233125e6321cc4cab15496089c25cfe7834f9d8",
+            "predictions_verified": true
+        }
+    ],
+    "software": {
+        "python": "3.12.1",
+        "pandas": "3.1.1",
+        "numpy": "2.5.5",
+        "scikit_learn": "1.9.1",
+        "joblib": "1.6.0"
+    }
+}
