@@ -1,0 +1,18 @@
+Variable,Exclusion Reason,Definition
+goal,Prediction target,Set to 1 if shot was a goal. Otherwise 0
+event,"Reveals whether the attempt was a goal, shot or miss","Whether the shot was a shot on goal (SHOT), goal, (GOAL), or missed the net (MISS)"
+homeTeamWon,Future game outcome,Set to 1 if the home team won the game. Otherwise 0.
+timeUntilNextEvent,Information from after the shot,Time between the shot and the next event that happens in the game after the shot
+shotPlayContinuedOutsideZone,Post-shot outcome,"Set to 1 if play continued after the shot. (not a goal, goalie stop, or out of play), but the next event was outside of the attacking zone. Otherwise 0."
+shotPlayContinuedInZone,Post-shot outcome,"Set to 1 if play continued after the shot. (not a goal, goalie stop, or out of play) and the next event was inside the attacking zone. Otherwise 0."
+shotGoalieFroze,Post-shot goalie action,Set to 1 if the goalie froze the puck within 1 second of the shot. Otherwise 0
+shotPlayStopped,Post-shot outcome,"Set to 1 if the play stopped after the shot for a reason beyond a goalie freeze. (Puck went outside the playing surface, dislodged net, etc). Otherwise 0"
+shotGeneratedRebound,Rebound generated after the current shot,Set to 1 if the shot generated a rebound shot within 3 seconds of the this shot.
+shotWasOnGoal,Reveals shot outcome,Set to 1 if the shot was on net. (Either a goal or a goalie save)
+xGoal,External expected goals benchmark,"The probability the shot will be a goal. Also known as ""Expected Goals"""
+xFroze,External model prediction,The probability the goalie will freeze the puck and their will be a stoppage of play within 1 second of the shot
+xRebound,External model prediction,The probability there will be another shot within 3 seconds of this shot occuring
+xPlayContinuedInZone,External model prediction,The probability that the play will continue in the zone after the shot. Defined as the next event after the shot also occuring in the offensive zone and no player changes occuring. Does not include the xRebound probability
+xPlayContinuedOutsideZone,External model prediction,The probability that the play leaves the zone after the shot.
+xPlayStopped,External model prediction,"The probability the play stops after the shot for a reason other than a goal or goalie freezing the puck. For example, the puck is shot into the netting or the net is dislodged, etc."
+xShotWasOnGoal,External model prediction,The probability the shot was on net. (Either a goal or a goalie save)

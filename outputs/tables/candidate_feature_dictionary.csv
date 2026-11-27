@@ -1,0 +1,17 @@
+Variable,Feature Group,Feature Type,Definition
+arenaAdjustedShotDistance,Basic,Numerical,The shot distance adjusted for arena recording bias. Uses the same methodology as War On Ice proposed by Schuckers and Curro. blog.war-on-ice.com/
+shotAngleAdjusted,Basic,Numerical,The absolute value of the shot angle
+shotType,Basic,Categorical,"Type of the shot. (Slap, Wrist, etc)"
+timeSinceLastEvent,Contextual,Numerical,Time between the shot and the event that took place before the shot
+distanceFromLastEvent,Contextual,Numerical,The distance between the shot location and the previous event's location in feet
+shotAnglePlusRebound,Contextual,Numerical,The difference in angle between the previous shot and this shot if this shot is a rebound. Is otherwise set to 0
+homeSkatersOnIce,Contextual,Numerical,The number of skaters on the ice for the home team. Does not count the goalie
+awaySkatersOnIce,Contextual,Numerical,The number of skaters on the ice for the away team. Does not count the goalie
+homeTeamGoals,Contextual,Numerical,Home team goals before the shot took place
+awayTeamGoals,Contextual,Numerical,Away team goals before the shot took palce
+shotRebound,Contextual,Binary,Set to 1 if the shot is a rebound. (If the last event was a shot and within 3 seconds of this shot)
+shotRush,Contextual,Binary,Set to 1 if the shot was on a rush. (If the last event was in another zone and within 4 seconds)
+shotOnEmptyNet,Contextual,Binary,Set to 1 if the shot was on an empty net. Otherwise 0.
+offWing,Contextual,Binary,"Set to 1 if the shot is from the left side of the ice and the shooter is a right shot, or vice-versa. Otherwise 0"
+lastEventCategory,Contextual,Categorical,"The type of event before the shot.Shot, hit, etc. "
+shooterLeftRight,Contextual,Categorical,Whether the shooter is a left or right shot. L/R
