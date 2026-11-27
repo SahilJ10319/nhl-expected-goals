@@ -1,0 +1,2 @@
+observed_log_loss_reduction,bootstrap_mean,bootstrap_standard_error,confidence_level,ci_lower,ci_upper,replicates,games,observations,confidence_interval_above_zero
+0.005256472482683981,0.00526576729596005,0.0003681376697999432,0.95,0.004555678662281703,0.006003827354399978,2000,2792,239141,True

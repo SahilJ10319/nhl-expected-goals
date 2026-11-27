@@ -1,0 +1,8 @@
+artifact_id,role,encoded_features,checksum_match,configuration_match
+m1_basic,Primary,18,True,True
+m2_expanded,Primary,40,True,True
+m1_raw_distance,Sensitivity,18,True,True
+m2_raw_distance,Sensitivity,40,True,True
+m2_without_score,Sensitivity,39,True,True
+m1_unknown_suppressed,Sensitivity,17,True,True
+m2_unknown_suppressed,Sensitivity,39,True,True
