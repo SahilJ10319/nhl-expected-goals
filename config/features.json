@@ -1,0 +1,67 @@
+{
+    "status": "proposed",
+    "target": "goal",
+    "basic": {
+        "numerical": [
+            "arenaAdjustedShotDistance",
+            "shotAngleAdjusted"
+        ],
+        "binary": [],
+        "categorical": [
+            "shotType"
+        ],
+        "features": [
+            "arenaAdjustedShotDistance",
+            "shotAngleAdjusted",
+            "shotType"
+        ]
+    },
+    "expanded": {
+        "numerical": [
+            "arenaAdjustedShotDistance",
+            "shotAngleAdjusted",
+            "timeSinceLastEvent",
+            "distanceFromLastEvent",
+            "shootingSkaters",
+            "defendingSkaters",
+            "scoreDifferential"
+        ],
+        "binary": [
+            "shotRebound",
+            "shotRush",
+            "shotOnEmptyNet"
+        ],
+        "categorical": [
+            "shotType",
+            "lastEventCategory",
+            "offWingStatus"
+        ],
+        "features": [
+            "arenaAdjustedShotDistance",
+            "shotAngleAdjusted",
+            "shotType",
+            "timeSinceLastEvent",
+            "distanceFromLastEvent",
+            "shootingSkaters",
+            "defendingSkaters",
+            "scoreDifferential",
+            "shotRebound",
+            "shotRush",
+            "shotOnEmptyNet",
+            "lastEventCategory",
+            "offWingStatus"
+        ]
+    },
+    "benchmark": "xGoal",
+    "event_key": [
+        "season",
+        "game_id",
+        "id"
+    ],
+    "game_key": [
+        "season",
+        "game_id"
+    ],
+    "random_state": 42,
+    "primary_metric": "log_loss"
+}

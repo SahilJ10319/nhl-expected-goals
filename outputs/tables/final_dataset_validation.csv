@@ -1,0 +1,21 @@
+Validation Check,Passed,Status
+Expected observation count,True,PASS
+Expected goal count,True,PASS
+Unique shot identifiers,True,PASS
+Unique composite event identifiers,True,PASS
+Complete identifiers,True,PASS
+Binary target outcomes,True,PASS
+Target and event consistency,True,PASS
+Complete chronological assignment,True,PASS
+Expected chronological partition sizes,True,PASS
+No game overlap between partitions,True,PASS
+All basic predictors available,True,PASS
+All expanded predictors available,True,PASS
+No prohibited model inputs,True,PASS
+Complete categorical predictors,True,PASS
+Finite non-missing numerical predictors,True,PASS
+Valid binary predictors,True,PASS
+Complete MoneyPuck benchmark probabilities,True,PASS
+Valid MoneyPuck probability range,True,PASS
+Unchanged MoneyPuck benchmark probabilities,True,PASS
+Unchanged target outcomes,True,PASS

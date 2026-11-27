@@ -1,0 +1,4 @@
+Variable,Invalid Before,Missing Before,Values Replaced,Missing After,Treatment
+homeSkatersOnIce,24,0,24,24,Replace invalid values with NaN
+awaySkatersOnIce,26,0,26,26,Replace invalid values with NaN
+timeSinceLastEvent,1,0,1,1,Replace invalid values with NaN

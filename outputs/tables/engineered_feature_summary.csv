@@ -1,0 +1,8 @@
+Variable,Data Type,Missing Count,Training Unique Values
+shootingSkaters,float64,28,5
+defendingSkaters,float64,22,5
+manpowerAdvantage,float64,50,9
+shootingTeamGoals,int64,0,12
+defendingTeamGoals,int64,0,11
+scoreDifferential,int64,0,21
+offWingStatus,category,0,3

@@ -1,0 +1,21 @@
+Measurement,Value
+Original observations,2079359.0
+Redundant observations removed,1541.0
+Exceptional period observations removed,1.0
+Total observations removed,1542.0
+Final analysis observations,2077817.0
+Original goals,140157.0
+Goals removed,92.0
+Final goals,140065.0
+Categorical missing values replaced,12255.0
+Invalid numerical values replaced,51.0
+Engineered features,7.0
+Final dataset attributes,39.0
+Basic model predictors,3.0
+Expanded model predictors,13.0
+Training observations,1594178.0
+Validation observations,244498.0
+Testing observations,239141.0
+Final structural validation checks passed,20.0
+Processed dataset size (MiB),71.74
+Dataset reload time (seconds),0.24

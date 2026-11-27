@@ -1,0 +1,14 @@
+Variable,Feature Type,Basic Model,Expanded Model,Training Missing Count
+arenaAdjustedShotDistance,Numerical,True,True,0
+shotAngleAdjusted,Numerical,True,True,0
+shotType,Categorical,True,True,0
+timeSinceLastEvent,Numerical,False,True,1
+distanceFromLastEvent,Numerical,False,True,0
+shootingSkaters,Numerical,False,True,25
+defendingSkaters,Numerical,False,True,19
+scoreDifferential,Numerical,False,True,0
+shotRebound,Binary,False,True,0
+shotRush,Binary,False,True,0
+shotOnEmptyNet,Binary,False,True,0
+lastEventCategory,Categorical,False,True,0
+offWingStatus,Categorical,False,True,0
